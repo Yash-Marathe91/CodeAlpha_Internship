@@ -1,0 +1,7 @@
+Hello, this is a sample file for testing.
+Contact us at support@codealpha.com or hr@example.org.
+You can also reach our manager at john.doe123@gmail.co.in.
+Random text here... testing@domain.net
+Duplicate entry: support@codealpha.com
+Invalid email: test@com
+Another valid one: info.services@company.co
